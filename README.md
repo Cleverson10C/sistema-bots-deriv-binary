@@ -44,6 +44,6 @@ Inclui painéis administrativos, cadastro de clientes, gerenciamento de planos, 
 - Para integração com a Deriv/Binary, gere seu token de API na plataforma Deriv.
 - O projeto pode ser expandido com frontend, relatórios, automações e integrações de pagamento.
 
----
 
-Desenvolvido por [Cleverson].
+
+Desenvolvido por Cleverson10C 
