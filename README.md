@@ -7,8 +7,16 @@
 
 ## 📋 Sobre o projeto
 
-Sistema web completo para gestão e operação de bots conectados à corretora Deriv/Binary via API.
-Inclui painéis administrativos, cadastro de clientes, gerenciamento de planos, bots, aulas e operações automatizadas.
+A **Plataforma de Bots para Deriv/Binary** é um protótipo de back-end que organiza contas de usuários, configurações de bots, planos e materiais de aula em uma API.
+
+### Como funciona na prática
+
+1. As rotas de autenticação permitem entrar na plataforma. As operações de bots autenticadas permitem consultar, cadastrar, editar e excluir configurações associadas aos usuários.
+2. Planos e aulas são recursos próprios da API. O projeto também inclui um módulo separado para comunicação com a Deriv.
+
+### Como o projeto é construído
+
+O Flask separa os grupos de rotas em blueprints, o JWT identifica a sessão e o SQLAlchemy armazena os registros no SQLite.
 
 ## ✨ Funcionalidades
 
