@@ -37,6 +37,24 @@ O Flask separa os grupos de rotas em blueprints, o JWT identifica a sessão e o 
 - Estrutura pronta para integração com frontend
 
 
+## 🗂️ Estrutura do projeto
+
+```text
+sistema-bots-deriv-binary/
+├── app.py            # Inicialização da API Flask e registro das rotas
+├── models.py         # Modelos de usuários, bots, planos e aulas
+├── auth_routes.py    # Cadastro, login e autenticação
+├── admin_routes.py   # Operações administrativas de usuários
+├── bot_routes.py     # Cadastro e gerenciamento das configurações de bots
+├── plano_routes.py   # Gerenciamento dos planos
+├── aula_routes.py    # Gerenciamento das aulas
+├── deriv_api.py      # Módulo de integração com a Deriv
+├── instance/         # Diretório do banco de dados SQLite
+├── requirements.txt  # Dependências do projeto
+├── Procfile          # Comando de inicialização com Gunicorn
+└── README.md         # Documentação do projeto
+```
+
 ## 🚀 Como executar
 
 1. Clone o repositório
